@@ -1,0 +1,39 @@
+[package]
+name = "optomouse"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Settings, live data, statistics and window switching for the DAREU A970 with the open firmware"
+
+[dependencies]
+eframe = { version = "0.36.2", default-features = false, features = ["default_fonts", "glow"] }
+hidapi = { version = "2", default-features = false, features = ["windows-native"] }
+png = "0.18.1"
+tray-icon = "0.25.1"
+windows = { version = "0.62.2", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Com",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Ole",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_System_Variant",
+    "Win32_UI_Accessibility",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Shell",
+    "Win32_UI_Shell_Common",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[build-dependencies]
+winresource = "0.1.31"
+
+[profile.release]
+lto = true
+strip = true
