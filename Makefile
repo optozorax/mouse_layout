@@ -36,7 +36,7 @@ test: all build/test-layers build/test-camera
 
 # On the mouse: the check build for 25 seconds, then the new firmware, or the last verified one if the
 # check fails. What a970 cannot check, OptoMouse's own tests do afterwards, see README.md.
-FALLBACK = verified/playdev-ownpage-a4b8.bin
+FALLBACK = verified/playdev-camera-5ed9.bin
 # As the firmware repository's `make a970` names it: the Windows program from WSL.
 A970 = $(DAREU)/build/a970$(if $(shell command -v cargo.exe),.exe)
 upgrade: all
