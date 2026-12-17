@@ -19,11 +19,17 @@ cargo build --release      # target/release/optomouse.exe
 
 Changes work at once and last until the mouse loses power. **Save in the mouse** keeps them there, for any computer, with or without this program.
 
-## Video
+<img src="../images/optomouse-scrolling.jpg" alt="The Scrolling page: the boost curve and its settings" width="600">
+
+## Live and video
+
+<img src="../images/optomouse-live.jpg" alt="The Live page: movement, the camera's picture, surface quality, exposure and the wheel's contacts" width="600">
 
 The sensor either tracks or makes pictures, so the pointer stands still during video. Any mouse button ends it, and that press does nothing else. The mouse takes care of this by itself: if this program hangs or ends, the pointer is back within two seconds.
 
 ## Statistics
+
+<img src="../images/optomouse-clicks.jpg" alt="The Statistics page with the map of clicks" width="600">
 
 - **Paths.** Every pixel that the pointer crosses counts once per crossing, however fast it moves. Resting on a pixel adds nothing. Leaps that a program makes with the pointer are left out.
 - **Clicks.** Where buttons were pressed.

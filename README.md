@@ -1,6 +1,28 @@
 # optozorax's A970 layout and OptoMouse
 
-My layout for the [open firmware of the wired DAREU A970](https://github.com/optozorax/dareu-a970), and the Windows program that goes with it. The firmware core, its test tools and the flasher `a970` come from that repository, which the Makefile expects next to this one as `DAREU`:
+My layout for the [open firmware of the wired DAREU A970](https://github.com/optozorax/dareu-a970), and the Windows program that goes with it.
+
+## Layers
+
+Holding a side button gives every other button and the wheel another meaning, and the lights show which one is on. [All of it](layout/README.md) works without any program on the PC; [OptoMouse](app/README.md) makes the red layer smarter.
+
+<img src="images/optomouse-layers.jpg" alt="The four layers as OptoMouse shows them: tabs, windows, volume and precision, games" width="720">
+
+## What the mouse sees
+
+An optical mouse is a small camera. A program of our own in its sensor sends the pictures to the PC, 36 × 36 pixels, up to 30 times a second.
+
+<img src="images/surfaces.png" alt="Moving pictures from the sensor on different surfaces" width="816">
+
+## Statistics
+
+Where the pointer has been and where buttons were pressed, since the first day. OptoMouse keeps them on the PC, nowhere else.
+
+<img src="images/optomouse-paths.jpg" alt="OptoMouse's Statistics page: a map of every path of the pointer over the screen, with distance, clicks, notches and use of each layer" width="720">
+
+## Build
+
+The firmware core, its test tools and the flasher `a970` come from the firmware repository, which the Makefile expects next to this one as `DAREU`:
 
 ```sh
 git clone https://github.com/optozorax/dareu-a970 DAREU
